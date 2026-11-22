@@ -1,0 +1,15 @@
+node_modules/
+out/
+dist/
+coverage/
+.vscode-test/
+test-results/
+*.vsix
+*.log
+*.blend1
+__pycache__/
+
+# Личное: папки, правила и список проектов пользователя
+*.local.json
+.env
+.env.*
